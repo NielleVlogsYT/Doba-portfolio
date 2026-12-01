@@ -113,12 +113,30 @@ img {
     max-height: calc(100vh - 28px);
     margin: 14px 0 14px 8px;
     padding: 12px 16px 16px;
-    overflow: hidden;
+    overflow-y: auto;
+    overflow-x: hidden;
     background-color: #131416;
     border: 1px solid var(--rule);
     border-radius: 22px;
     text-align: center;
     align-items: center; /* Prevent horizontal stretching */
+}
+
+/* ---------- scrollbar for rail sidebar ---------- */
+.rail::-webkit-scrollbar {
+    width: 8px;
+}
+.rail::-webkit-scrollbar-track {
+    background: transparent;
+}
+.rail::-webkit-scrollbar-thumb {
+    background-color: rgba(241, 241, 239, 0.16);
+    border-radius: 4px;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+}
+.rail::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(241, 241, 239, 0.35);
 }
 
 /* ---------- animated portrait (rail sidebar) ---------- */
