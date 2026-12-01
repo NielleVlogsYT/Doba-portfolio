@@ -1,0 +1,878 @@
+﻿Pull quote 
+ Pull quote 
+  
+  
+
+
+
+Bulacan State University – Meneses Campus
+College of Engineering  /  Computer Engineering Department
+CPE 411L  •  Web Engineering Laboratory
+Student Lab Sheet  •  Laboratory Exercises 1 and 2
+Version Control, Team Workflow, Requirements, and Product Backlog
+Instructor: Engr. Madelyn Adelaida B. De Guzman
+How to use this sheet
+•  Make a copy of this file first. Fill it out while you do Lab Exercise 1 and Lab Exercise 2, at home or in class.
+•  Paste or insert a screenshot in each proof box. Keep the page URL visible.
+•  Each lab is worth 100 points. There are five criteria worth 20 points each. Each criterion is all or nothing: 20 points if fully met, otherwise 0.
+•  The Score column is for the instructor.
+Do not invent work.  Stay inside these two lab exercises. Later labs will use the same repository and backlog.
+	
+
+Assumptions
+•  The course is CPE 411L Web Engineering Laboratory. The lab codes are 411L-L1 and 411L-L2.
+•  Examples use a campus merch shop. A similar store is fine.
+•  Use only the free GitHub plan and a free or open-source stack.
+•  Create the GitHub Project from the built-in template named Iterative development. Do not start from a blank Board, Table, or Roadmap.
+•  Assumption: set each iteration to 2 weeks if the template does not already use that length.
+Team information
+Table 1. Group and section
+Field
+	Your answer
+	Group name
+	CPLM
+	Section
+	4A
+	Shop or project name
+	Campus-Preloved_Marketplace
+	
+
+Table 2. Team members and roles
+Fill one person per role. The Product Owner does not code and is not the owner of a coding Issue or pull request.
+Role
+	Full name
+	GitHub username
+	Product Owner (does not code)
+	Icawalo, Jhon Denielle A.
+	NielleVlogsYT 
+	QA / Scrum Master
+	Chryztel Anzel Cunanan 
+	chryztel12-rgb 
+	Frontend Developer
+	Pauljohn Adriano 
+	Pauljohn-12 
+	Backend Developer
+	Kalvin Vishnu Negapatan 
+	vishnaur 
+	
+
+Table 3. Shared links
+Item
+	URL or path
+	GitHub repository URL
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace 
+	GitHub Project URL
+	https://github.com/users/NielleVlogsYT/projects/1 
+	Client notes file or Issue
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/34
+	Product backlog (Issues or Project view)
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues 
+	Scope list and traceability table
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/35
+	
+
+Words used in this sheet
+Table 4. Short glossary
+Term
+	Meaning
+	Repository (repo)
+	The shared GitHub folder for the team's code and files.
+	Commit
+	A saved snapshot of your work.
+	Branch
+	A separate line of work, apart from main.
+	Pull Request (PR)
+	A request to merge your branch into main.
+	Issue
+	A tracked task or user story in the repository.
+	Product backlog
+	The ordered list of user stories, owned by the Product Owner.
+	User story
+	As a <role>, I want <action>, so that <purpose>.
+	Given / When / Then
+	A testable example: starting state, action, and result.
+	Iteration
+	A fixed block of time for planned work, such as 2 weeks.
+	.env
+	A local file for real keys. Do not commit it.
+	.env.example
+	A sample key list with fake or empty values, safe to commit.
+	.gitignore
+	The list of files Git should not track, including .env.
+	
+
+Laboratory Exercise 1: Version Control and Team Workflow (411L-L1)
+Objective.  Build one shared GitHub workspace that any teammate can run. Do work on a branch, have a teammate review it, and keep tasks and secrets in order.
+What to produce
+1.  A shared GitHub repository with all members added as collaborators.
+2.  A role list in the README (name, GitHub username, and assigned role).
+3.  README Setup steps that let another member run the project.
+4.  One feature branch and a PR that a teammate reviewed and merged.
+5.  Five assigned Issues, plus .gitignore and .env.example, with no secrets committed.
+6.  A GitHub Project created from the Iterative development template, linked to the repo.
+Lab Exercise 1, Criterion 1 — Team workspace and access (20 points)
+Pass condition.  The team is formed with assigned roles and shared workspace access.
+What to do
+1.  Assign the four roles in Table 2. The Product Owner does not code.
+2.  Create one shared GitHub repository on the free plan.
+3.  Invite every member as a collaborator with access to the repo.
+4.  Record each name, GitHub username, and role in the README.
+Table 5. Criterion 1 answers
+Item
+	Your answer
+	Repository URL
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace
+	Repository name
+	Campus-Pre-loved-Marketplace
+	Who created the repo?
+	Icawalo, Jhon Denielle A. | NielleVlogsYT | Product Owner
+	
+
+Proof 1A.  Repository collaborators page (all members visible).
+  
+
+	
+
+Proof 1B.  README role list (names, GitHub usernames, and roles).
+  
+
+	
+
+Lab Exercise 1, Criterion 2 — Reproducible setup (20 points)
+Pass condition.  Clear setup steps let another member run the project.
+What to do
+1.  Choose a free or open-source stack you can run locally.
+2.  Write a README Setup section with install, .env copy, and start steps.
+3.  Include a starter project that runs (a simple home page is enough).
+4.  Ask the QA / Scrum Master, who did not write the setup, to follow the README.
+Example README Setup section
+Example only.  1. Install Node.js 20 or later from the official site.  2. Copy .env.example to .env on your own computer.  3. Run npm install in the project folder.  4. Start the app with npm start.  5. Open http://localhost:3000 in your browser.  A team may use another free stack if the README still lets a teammate run the app.
+	
+
+Table 6. Criterion 2 answers
+Item
+	Your answer
+	Stack used (example: Node.js)
+	 Node.js
+	Command to start the app
+	npm install, npm start
+	Who followed the README? (QA / Scrum Master)
+	Cunana, Chryztel Anzel|chryztel12-rgb | QA / Scrum Master
+	Did the app run? (Yes / No)
+	Yes
+	
+
+Proof 2A.  README Setup section in the repo.
+  
+
+	
+
+Proof 2B.  A teammate running the app by following the README.
+  
+  
+
+	
+
+Lab Exercise 1, Criterion 3 — Branch workflow (20 points)
+Pass condition.  Task work is on a feature branch and submitted for merge.
+What to do
+1.  Pick one starter coding Issue as your first task. Do not assign a coding Issue or PR to the Product Owner.
+2.  Make a feature branch from main for that task.
+3.  Commit your work with a clear message.
+4.  Open a Pull Request (PR), which is a request to merge your branch.
+Example branch name:  feature/add-readme-setup
+Example commit message:  Add README setup so teammates can run the shop
+Table 7. Criterion 3 answers
+Item
+	Your answer
+	Starter Issue used (number and title)
+	#1 - README Setup section and a starter app
+	Branch name
+	feature/add-readme-setup
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/tree/feature/add-readme-setup
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/pull/6
+	Kalvin Vishnu Negapatan (vishnaur)
+	Add README setup instructions and Express starter app
+	Who opened the PR? (not the Product Owner)
+	Chryztel Anzel Cunanan (chryztel12-rgb) - QA / Scrum Master
+	Commit message
+	Add README setup instructions and Express starter app
+	
+
+Proof 3.  Feature branch and the open Pull Request.
+Insert a screenshot here. Keep the page URL visible.
+	
+
+Lab Exercise 1, Criterion 4 — Independent review and integration (20 points)
+Pass condition.  A teammate reviews the change, and accepted work is merged.
+What to do
+1.  Ask a teammate who did not write the change to review the PR. The QA / Scrum Master may also be the reviewer.
+2.  Have the reviewer leave a comment or an approval on GitHub.
+3.  Fix any requested changes on the same branch.
+4.  Merge the accepted PR into main.
+5.  Do not merge your own PR without that review.
+Table 8. Criterion 4 answers
+Item
+	Your answer
+	Merged PR URL
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/pull/6
+	Reviewer name and role
+	Chryztel Anzel Cunanan (chryztel12-rgb) - QA / Scrum Master
+	Review type (comment or approval)
+	Approval
+	Merged into main? (Yes / No)
+	Yes
+	
+
+Proof 4.  Merged PR page showing a teammate's review and the merge into main.
+  
+
+	
+
+Lab Exercise 1, Criterion 5 — Traceability and secret hygiene (20 points)
+Pass condition.  Tasks are assigned to members, and no secrets are committed.
+What to do — Issues and secrets
+1.  Open five Issues, one for each starter task below. Assign Issue 5 (Project setup) to the Product Owner, Issue 2 to the QA / Scrum Master, Issues 3 and 4 to the Frontend Developer, and Issue 1 to the Backend Developer.
+2.  Keep real keys only in a local .env file, never in the repo.
+3.  Ignore .env in a .gitignore file, along with other secret files.
+4.  Provide a .env.example that lists needed keys with fake or empty values.
+5.  Check the files and history so no passwords, API keys, or tokens were committed.
+Starter Issues for the online store
+Create these five Issues and assign them as follows. Do not assign a coding Issue or PR to the Product Owner.
+Table 9. Lab Exercise 1 starter Issues (fill in numbers and links)
+Task
+	Assigned role
+	Issue no.
+	Issue URL
+	Write the README Setup section and a starter app so a teammate can run the shop.
+	Backend Developer
+	1
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/1
+	Add .gitignore and .env.example, keep .env untracked, and follow the README to confirm the app runs.
+	QA / Scrum Master
+	2
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/2
+	Build a simple home page for the shop with a title and a short welcome line.
+	Frontend Developer
+	3
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/3
+	Show three sample products (name, price, and a photo placeholder) on a list page.
+	Frontend Developer
+	4
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/4
+	Set up the GitHub Project from the Iterative development template and confirm all five Issues are assigned.
+	Product Owner
+	5
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/5
+	
+
+Table 10. Secret hygiene check
+Check
+	Yes / No
+	File or command used
+	.gitignore includes .env
+	yes
+	.gitignore (line 2: .env)
+	.env.example is in the repo with fake or empty values
+	yes
+	.env.example (PORT=3000, GCASH_API_KEY=replace-me)
+	.env is not in the repo (git ls-files .env is empty)
+	yes
+	Git ls-files .env (empty)
+	No passwords, API keys, or tokens were committed
+	yes
+	Git ls-files (no .env listed)
+	
+
+Proof 5A.  The five assigned Issues (list or Project view).
+  
+
+	
+
+Proof 5B.  .gitignore and .env.example in the repo, and a check that .env was not committed.
+  
+
+	
+
+Product Owner: create the GitHub Project (Issue 5)
+The Product Owner leads this step. Create the project from GitHub's built-in Iterative development template. Do not choose a blank Board and do not invent column names.
+A. Create the project from the template
+1.  On GitHub, open the Projects page for the account that owns the repo, then click New project.
+2.  Under the built-in templates, select Iterative development. Do not click Table, Board, or Roadmap under “Start from scratch.”
+3.  Review the fields, views, workflows, and insights shown in the preview, then name the project (example: Campus Merch Shop) and click Create project.
+4.  If GitHub offers to import items from a repository, you may import the open Issues from the team repo.
+B. Record what the template created
+GitHub does not publish a fixed list of Status options or view tab names for this template in its docs. Write the names you actually see after you create the project. Use those Status options as they are. Do not rename them to Backlog, Ready, In Progress, In Review, or Done unless those names already appear.
+Table 11. Iterative development template, as your project shows it
+Item
+	Write the exact names you see
+	Template selected
+	Iterative development
+	View tab names
+	Current iteration, Next iteration, Prioritized backlog, Roadmap, In review, My items
+	Backlog, Ready, In progress, In review, Done
+	Backlog, Ready, In progress, In review, Done
+	Fields present (list them)
+	Title, Assignees, Status, Linked pull requests, Sub-issues progress, Priority, Size, Estimate
+	Iteration length you set
+	2 weeks (team assumption, unless already set)
+	
+
+C. Set the iteration length, link the repo, and add Issues
+1.  Open the Iteration field settings. If the length is not already 2 weeks, set each iteration to 2 weeks. GitHub creates iterations as repeating blocks of time. You can later filter work with @current and @next.
+2.  Link the project to the team repository: open the repo, click Projects, click Link a project, and select this project.
+3.  In the project Settings, set the team repository as the default repository, then save.
+4.  Add all five Lab Exercise 1 Issues to the project. In the project, paste each Issue URL into the bottom row, or type # and search, or use Add item from repository.
+5.  Confirm each Issue still has the right assignee.
+6.  Set Status using the options the template provides. Set Iteration for work you will do now to the current iteration.
+7.  Copy the Project URL into Table 3 and take a screenshot with the URL visible.
+Table 12. Project setup answers
+Item
+	Your answer
+	Project name
+	CPLM Project Board
+	Project URL
+	https://github.com/users/NielleVlogsYT/projects/1
+	Repo linked? (Yes / No)
+	Yes
+	Default repository set? (Yes / No)
+	Yes
+	All five Issues added to the project? (Yes / No)
+	Yes
+	Current iteration name, as shown
+	Iteration 1
+	
+
+Proof 5C.  Iterative development project with the five assigned Issues and the Project URL visible.
+Insert a screenshot here. Keep the page URL visible.
+	
+
+Lab Exercise 1 self-check and score
+Mark each row ready only if the pass condition is fully met. The instructor fills the Score column with 0 or 20.
+Table 13. Lab Exercise 1 checklist (100 points)
+Criterion
+	Ready to submit if
+	Pts
+	Ready? (Yes/No)
+	Score (0 or 20)
+	Team workspace and access
+	Roles listed; all have repo access
+	20
+	Yes
+	
+
+	Reproducible setup
+	Teammate can run the project from README
+	20
+	Yes
+	
+
+	Branch workflow
+	Feature branch has a PR for merge
+	20
+	Yes
+	
+
+	Independent review and integration
+	Merged PR shows a teammate review
+	20
+	Yes
+	
+
+	Traceability and secret hygiene
+	Issues assigned; no secrets in repo
+	20
+	Yes
+	
+
+	TOTAL
+	All five rows ready (0 or 20 each)
+	100
+	Yes
+	
+
+	
+
+What to submit — Lab Exercise 1
+1.  Link to the team GitHub repository.
+2.  Screenshot or page showing all members have access, plus the role list in the README.
+3.  README Setup section, plus a screenshot of a teammate running the app from those steps.
+4.  Link to the merged PR that shows a teammate's review.
+5.  Links to the five assigned Issues, the .gitignore and .env.example files, and the Project URL.
+Laboratory Exercise 2: Requirements and Product Backlog (411L-L2)
+Objective.  Write down what the store must do and what it will not do. Turn those needs into user stories you can test, and set a scope the team can finish.
+What to produce
+1.  Client notes that record the problem, rules, and what is out of scope.
+2.  A product backlog of user stories in the role-action-purpose form.
+3.  A Given/When/Then acceptance example on every story.
+4.  Priority, owner, and work order for every story.
+5.  Required features, exclusions, and a traceability table.
+Lab Exercise 2, Criterion 1 — Discovery evidence (20 points)
+Pass condition.  Client notes record the problem, rules, and what is out of scope.
+What to do
+1.  Meet as a team and treat one member or a classmate as the client.
+2.  Write the problem: who the shop serves and what is hard today (for example, long lines at the org merch booth).
+3.  Record the rules, such as GCash payment or school-email sign-in.
+4.  List what is out of scope for now, such as delivery tracking.
+Table 14. Client notes
+Item
+	Your team's notes
+	Who acted as the client?
+	Jhon Denielle Icawalo (NielleVlogsYT), Project Manager and Marketplace Owner
+	Problem (who the shop serves and what is hard today)
+	Students and the public who want affordable pre-loved campus essentials (textbooks, calculators, lab gear, uniforms, electronics, school and dorm supplies), and sellers who want to earn from items they no longer use. Today, new items are expensive and selling is messy in scattered Facebook groups and chats: listings get buried, there is no search or filter, price and condition are hard to compare, and trust is low, with no ratings, unclear condition, scam risk, no order tracking, and unorganized payment, meetup and GCash verification
+
+
+	Rules (for example, GCash or school-email sign-in)
+	
+
+Sellers must post clear photos, an honest description, condition (Like New, Good or With Flaws) and a fair price. All listings need admin approval; prohibited, stolen, fake, severely damaged or misleading items are not allowed. Buyers pay by mock checkout or manual GCash; an order is confirmed only after the GCash reference or proof is verified. Meetup or pickup location and time are agreed by buyer and seller; order statuses are Pending, Confirmed, For Pickup or Shipped, Completed or Cancelled. Buyers and sellers rate each other only after a completed order.
+
+
+	Out of scope for now
+	
+
+Automatic GCash API integration (manual GCash payment with proof only); courier or nationwide shipping and delivery riders; automated refunds, escrow and dispute resolution; a native mobile app (web only, HTML, CSS and JS); live chat or real-time messaging.
+
+
+	Client notes file or Issue URL
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/34
+	
+
+Proof 6.  Client notes file or Issue that names the problem, the rules, and the out-of-scope items.
+Insert a screenshot here. Keep the page URL visible.
+	
+
+Lab Exercise 2, Criterion 2 — Story structure (20 points)
+Pass condition.  User stories state the role, requested action, and purpose.
+What to do
+1.  Turn the client notes into user stories in the product backlog.
+2.  Write each story as: As a <role>, I want <action>, so that <purpose>.
+3.  Give each story a short ID, such as US-01 or US-02.
+4.  Keep the role, action, and purpose specific (student, admin, or treasurer).
+Example user story
+US-03  As a student, I want to add a product to a Shopee-style cart, so that I can buy several items at once.
+Starter stories.  Use or adapt at least these eight stories for your store. Write your team's final wording in Table 15. Then create one GitHub Issue per story and add each Issue to the Iterative development project.
+Table 15. User stories all in the github repository
+ID
+	As a (role)
+	I want (action)
+	so that (purpose)
+	Issue no.
+	Issue URL
+	US-01
+	student
+	Browse products on the homepage
+	I can quickly find items I like
+	7
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/7
+	US-02
+	student
+	Register and log in
+	I can buy and sell items
+	8
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/8
+	US-03
+	student
+	Search and filter products
+	I can quickly find the specific item I need
+	9
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/9
+	US-04
+	student
+	View a product page
+	I can check the item’s details before buying
+	10
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/10
+	US-05
+	student
+	Add items to a cart
+	I can buy several items at once
+	11
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/11
+	US-06
+	student
+	Mock checkout
+	I can place an order without paying online
+	12
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/12
+	US-07
+	student
+	Pay through GCash
+	I can pay cashless for my order
+	13
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/13
+	US-08
+	student
+	Track my order status
+	I know when my order is ready for pickup
+	14
+	https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/14
+	
+
+If you adapt a starter story, replace the text in that row with your team's wording. You may add more stories below if the client notes require them, but these eight are enough for this lab.
+Product backlog view or Issue list URL: __________________________https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues______________________
+Proof 7.  Product backlog (GitHub Issues or a Project view) where every story uses role, action, and purpose.
+Insert a screenshot here. Keep the page URL visible.
+	
+
+Lab Exercise 2, Criterion 3 — Acceptance conditions (20 points)
+Pass condition.  Each story has a clear, testable example of expected behavior.
+What to do
+1.  Add at least one Given/When/Then example to every story.
+2.  Name the starting state (Given), the action (When), and the result (Then).
+3.  Write the example so a teammate can test it without guessing.
+4.  Avoid vague words such as “works well” or “user-friendly.”
+Example Given/When/Then
+Given I am viewing the hoodie product page, When I tap Add to cart, Then the cart shows 1 hoodie and the updated total.
+Table 16. Given / When / Then for each story all in the github repository
+ID
+	Given (starting state)
+	When (action)
+	Then (result)
+	US-01
+	I open the homepage.
+	It loads.
+	At least 3 product cards show, each with photo, name, price and condition, and clicking a product opens its product page.
+	US-02
+	I am logged out.
+	I register with a valid email and password.
+	My account is created and I see the logged-in homepage. Logging in with the wrong password shows Incorrect password and I stay logged out.
+	US-03
+	At least 3 listings exist.
+	I search calculator and filter price 500 or less and condition Good.
+	Only matching listings show and the result count updates.
+	US-04
+	A listing exists.
+	I open it.
+	Its photo, price, condition, description and seller name are all visible.
+	US-05
+	A product page.
+	I add 1 item.
+	The cart badge shows 1 and the cart lists that item at the correct price. Removing it shows 0 items or Cart is empty.
+	US-06
+	A cart with 1 item.
+	I complete mock checkout.
+	An order is created with status Pending and an order number is shown.
+	US-07
+	A Pending order.
+	I submit a GCash reference number and proof of payment.
+	The order shows Payment submitted - awaiting verification and the reference is saved on the order.
+	US-08
+	An order exists.
+	I open My Orders.
+	Its status shows as exactly one of Pending, Confirmed, For Pickup, Shipped, Completed or Cancelled, and it changes when the seller or admin updates it.
+	
+
+Proof 8.  Each story Issue or backlog row includes a Given/When/Then example.
+Insert a screenshot here. Keep the page URL visible.
+	
+
+Lab Exercise 2, Criterion 4 — Priorities and ownership (20 points)
+Pass condition.  Stories have priorities, owners, and a sensible work order.
+What to do
+1.  Give each story a priority (Must, Should, or Could). Add a Must, Should, or Could label on the GitHub Issue.
+2.  Assign an implementation owner to each story (QA / Scrum Master, Frontend Developer, or Backend Developer). Do not assign a coding story to the Product Owner. The Product Owner owns the backlog, the client notes, and the project, and sets priority and order.
+3.  Order the backlog so Must stories that unlock other work come first (browse, then cart, then checkout).
+4.  Record this order in the GitHub Project and in Table 17.
+How to record work on the Iterative development project
+1.  Open the same project you created in Lab Exercise 1 (the Iterative development template).
+2.  Add or link every Lab Exercise 2 story Issue to the project.
+3.  Set Status using the Status options you wrote in Table 11. Do not add or rename columns to match an old board.
+4.  Set Iteration. Put Must stories that unlock other work in the current iteration first. You may put later stories in the next iteration.
+5.  If the template includes a Priority field, fill it as well. Do not use that field as a substitute for the Must / Should / Could Issue labels required by this lab.
+6.  If the template includes an Estimate field, you may leave it blank. This lab does not require estimates.
+7.  In a table or backlog-style view, drag the stories into work order, top to bottom.
+8.  Take a screenshot of a view that shows priority, owner, iteration, status, and order, with the Project URL visible.
+Table 17. Priority, owner, work order, and project fields all in github repository
+ID
+	Priority (Must / Should / Could)
+	Implementation owner
+	Work order (1 = first)
+	Iteration (current / next / none)
+	Status (from your template)
+	US-01
+	Must
+	Pauljohn Adriano (Front-end)
+	4
+	Iteration 1 (current)
+	Backlog
+	US-02
+	Must
+	Kalvin Vishnu Negapatan (Backend)
+	1
+	Iteration 1 (current)
+	Backlog
+	US-03
+	Must
+	Pauljohn Adriano (Front-end)
+	9
+	Iteration 1 (current)
+	Backlog
+	US-04
+	Must
+	Pauljohn Adriano (Front-end)
+	8
+	Iteration 1 (current)
+	Backlog
+	US-05
+	Must
+	Pauljohn Adriano (Front-end)
+	10
+	Iteration 1 (current)
+	Backlog
+	US-06
+	Must
+	Kalvin Vishnu Negapatan (Backend)
+	12
+	Iteration 1 (current)
+	Backlog
+	US-07
+	Must
+	Kalvin Vishnu Negapatan (Backend)
+	13
+	Iteration 1 (current)
+	Backlog
+	US-08
+	Must
+	Pauljohn Adriano (Front-end)
+	17
+	Iteration 1 (current)
+	Backlog
+	
+
+Ownership rule.  Do not name the Product Owner as the implementation owner of a coding story. Frontend or Backend should own stories such as cart, checkout, or stock.
+	
+
+Proof 9.  Project or backlog view that shows priority, owner, and work order for every story, with the Project URL visible.
+Insert a screenshot here. Keep the page URL visible.
+	
+
+Lab Exercise 2, Criterion 5 — Scope and test traceability (20 points)
+Pass condition.  Required features and exclusions are listed and traceable to stories.
+What to do
+1.  Name the required features for this store (search, cart, checkout, and stock).
+2.  List the exclusions (things you will not build now).
+3.  Map each required feature to one or more Story IDs.
+4.  Fill a traceability table with Feature, Story ID, and Acceptance condition.
+Table 18. Required features
+Required feature
+	Story ID(s)
+	Short note
+	Browse products on a homepage
+	US-01
+	At least 3 product cards show with photo, name, price and condition
+	Register / log in (school-email verified), password reset, edit profile
+	US-02, US-27, US-19, US-17
+	Account created with school email; wrong password shows an error
+	Search and filter by category, price, and condition
+	US-03
+	Only matching listings show; result count updates
+	Product page with photos, price, condition tags, flaw notes and seller info
+	US-04, US-22
+	Photo, price, condition, description and seller name all visible
+	Create, edit, and delete seller listings (admin approval before going live)
+	US-10, US-11, US-13
+	New listing saved as Pending approval, not yet visible to buyers
+	Cart (add / remove items)
+	US-05
+	Cart badge shows 1; removing shows 0 items or Cart is empty
+	Mock checkout with on-campus meetup location and time selection
+	US-06, US-23
+	Order created with status Pending and an order number
+	GCash manual payment with reference number / proof, reserved-item lock during payment
+	US-07, US-24
+	Reference saved; order shows awaiting verification; item Reserved for 15 minutes
+	Order tracking with statuses Pending, Confirmed, For Pickup/Shipped, Completed/Cancelled
+	US-08, US-12, US-20, US-21, US-26
+	Status shows as exactly one of the 6 statuses
+	Ratings and reviews after a completed order
+	US-09
+	Review appears on seller page; only after a Completed order
+	Price offers / negotiation
+	US-25
+	Seller receives the offer with Accept / Counter / Decline
+	Seller sales history and total earnings
+	US-18
+	Sales listed; total earnings equal the sum of sale prices
+	Admin dashboard, user management, GCash payment verification
+	US-14, US-15
+	Total users, listings, orders, sales each shown as a number
+	QA checklist for buyer, seller, and admin flows
+	US-16
+	Every flow marked Pass or Fail; all Must flows pass before presentation
+	
+
+Table 19. Exclusions (out of scope for now)
+Exclusion
+	Why it is out of scope for now
+	Automatic GCash API integration (manual GCash with proof only)
+	GCash has no public API for this project; the client rule is manual payment with proof verified before confirmation
+	Courier / nationwide shipping and delivery riders
+	Delivery is on-campus meetup or pickup only
+	Automated refunds, escrow and dispute resolution
+	Handled manually by the admin, or agreed by buyer and seller
+	Native mobile app (web only: HTML, CSS and JS)
+	The lab builds a web app only
+	Live chat / real-time messaging
+	Buyers contact sellers through the product page; meetup is agreed by buyer and seller
+	
+
+Example traceability rows (for a merch shop). Write your team's own rows in Table 20.
+Example only all in github repository
+Feature
+	Story ID
+	Acceptance condition
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	 
+Table 20. Traceability table (your team) 
+Feature
+	Story ID
+	Acceptance condition
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+Scope list and traceability file or Issue URL: ________________________________________________
+Proof 10.  Scope list (required features and exclusions) plus the traceability table in the repo, as a file or an Issue.
+Insert a screenshot here. Keep the page URL visible.
+	
+
+Lab Exercise 2 self-check and score
+Mark each row ready only if the pass condition is fully met. The instructor fills the Score column with 0 or 20.
+Table 21. Lab Exercise 2 checklist (100 points)
+Criterion
+	Ready to submit if
+	Pts
+	Ready? (Yes/No)
+	Score (0 or 20)
+	Discovery evidence
+	Notes list problem, rules, and exclusions
+	20
+	
+
+	
+
+	Story structure
+	Every story has role, action, and purpose
+	20
+	
+
+	
+
+	Acceptance conditions
+	Every story has a Given/When/Then example
+	20
+	
+
+	
+
+	Priorities and ownership
+	Priority, owner, and order are recorded
+	20
+	
+
+	
+
+	Scope and test traceability
+	Features and exclusions map to stories
+	20
+	
+
+	
+
+	TOTAL
+	All five rows ready (0 or 20 each)
+	100
+	
+
+	
+
+	
+
+What to submit — Lab Exercise 2
+1.  Client notes file or Issue link.
+2.  Product backlog link or tracker export, with story structure, Given/When/Then examples, priorities, owners, and work order.
+3.  Scope list of required features and exclusions.
+4.  Traceability table with Feature, Story ID, and Acceptance condition.
+Use the same repository.  Submit Lab Exercise 2 from the same GitHub repository and Iterative development project you set up in Lab Exercise 1. Later labs will keep using them.
+	
+
+meneses.campus@bulsu.edu.ph | (044) 792-2661
+Bulacan State University Meneses Campus, Triple Junction Subdivision, Matungao
+Bulakan, Bulacan 3017

@@ -1,0 +1,90 @@
+﻿1. Link to github repository:
+https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace
+
+Screenshot or page showing all members have access, plus the role list in the README 
+
+
+  
+
+
+
+2. Screenshot or page showing all members have access, plus the role list in the README 
+  
+
+
+
+
+
+3. README Setup section, plus a screenshot of a teammate running the app from those steps 
+
+
+  
+
+	  
+
+	  
+
+	  
+
+	
+
+
+
+
+
+4. Link to the merged PR that shows a teammate's review 
+https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/pull/6
+  
+
+
+
+
+
+
+
+5. Links to the 5 assigned Issues
+https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues
+  
+
+
+
+
+
+
+
+
+
+the .gitignore and .env.example files in the repo and verification:
+.  
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+Laboratory 2:
+1. Client notes (Issue link)
+https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/34
+* Issue #34 "Client notes - Campus Pre Loved Marketplace" - problem, rules, and out-of-scope all filled in. (Criterion 1: Discovery evidence)
+2. Product backlog (link)
+Issues: https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues
+Board: https://github.com/users/NielleVlogsYT/projects/1
+* 27 user stories, US-01 to US-27 (Issues #7–#33), each in role–action–purpose form (Criterion 2: Story structure)
+* Every story has a Given/When/Then acceptance example with a visible, countable result (Criterion 3: Acceptance conditions)
+* Every story has a Must/Should priority label, a named Assignee as owner, and a place in the work order on the board's "Prioritized backlog" view; the 17 Must stories are in Iteration 1 (Criterion 4: Priorities and ownership)
+3. Scope list (required features and exclusions)
+https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/35
+* Issue #35 "SCOPE - Campus Pre Loved Marketplace" - required features list and exclusions copied from the client notes. (Criterion 5: Scope and test traceability)
+4. Traceability table (Feature, Story ID, Acceptance condition)
+https://github.com/NielleVlogsYT/Campus-Pre-loved-Marketplace/issues/35
+* Same Issue #35, below the scope list - all 27 features mapped to a Story ID and a short acceptance condition. (Criterion 5)

@@ -10,7 +10,7 @@
 
     async function loadContent() {
         try {
-            const res = await fetch('content.json?v=' + Date.now());
+            const res = await fetch('../content.json?v=' + Date.now());
             if (!res.ok) throw new Error('Failed to load content.json');
             content = await res.json();
             populatePage();
